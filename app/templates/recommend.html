@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Recommendations</h1>
+<p class="muted">Query: 
+  <strong>{{ skills or '—' }}</strong> · 
+  <strong>{{ desired or '—' }}</strong> · 
+  <strong>{{ location or '—' }}</strong>
+</p>
+<ul class="cards">
+  {% for j, score in recs %}
+  <li class="card">
+    <div class="score">Match: {{ '%.1f' % (score * 100) }}%</div>
+    <h3>{{ j.title }}</h3>
+    <p class="meta">{{ j.company }} — {{ j.location }} — {{ j.posted_at.strftime('%Y-%m-%d') }}</p>
+    {% if j.tags %}<p><strong>Tags:</strong> {{ j.tags }}</p>{% endif %}
+    <p>{{ j.description[:320] }}{% if j.description|length > 320 %}...{% endif %}</p>
+  </li>
+  {% else %}
+  <p>No recommendations yet. Try different skills or seed the database.</p>
+  {% endfor %}
+</ul>
+{% endblock %}

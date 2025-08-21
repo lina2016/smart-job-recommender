@@ -1,0 +1,16 @@
+title,company,location,tags,description
+Python Backend Engineer,Nimbus Analytics,"San Jose, CA","python, flask, mysql, rest api, docker","Build and maintain RESTful services in Flask, integrate with MySQL, and design scalable data ingestion pipelines. Collaborate with data engineers to expose machine learning features."
+Data Engineer (Entry),Skyline Data,"Sunnyvale, CA","python, airflow, sql, etl, gcp","Support ETL pipelines, author Airflow DAGs, and optimize SQL queries. Collaborate with ML team to prepare features and ensure data quality."
+ML Engineer - Recommenders (Jr),RecoWorks,"Mountain View, CA","scikit-learn, tensorflow, python, nlp, recommenders","Implement and evaluate recommendation algorithms, perform A/B testing, and integrate models into production APIs."
+Full-Stack Developer (PHP/Python),BlueWave Media,"Santa Clara, CA","php, laravel, python, flask, javascript",Maintain a Laravel codebase while building new microservices in Python/Flask. Collaborate with frontend team and DevOps.
+MLOps Assistant,ModelOps Co,"Palo Alto, CA","mlops, docker, kubernetes, ci/cd, python","Help maintain model serving infrastructure, containerize models, write CI pipelines, and monitor latency and drift."
+Data Analyst (Python),InsightBay,"San Francisco, CA","pandas, matplotlib, sql, dashboards","Analyze product metrics, build dashboards, and run cohort analyses. Communicate results to stakeholders."
+Junior NLP Engineer,LinguaSoft,"Cupertino, CA","nlp, spacy, transformers, python","Build NLP preprocessing pipelines, train text classifiers, and support inference services."
+Backend Engineer (FastAPI),ServiceGrid,"Fremont, CA","fastapi, python, postgres, microservices","Design and implement microservices with FastAPI, integrate with Postgres, and write comprehensive tests."
+Business Intelligence Developer,MetricMind,"San Mateo, CA","sql, etl, tableau, python","Develop ETL jobs, build Tableau dashboards, and automate reporting."
+Junior Data Scientist,QuantLeaf,"Oakland, CA","scikit-learn, pandas, experimentation","Explore datasets, build baseline models, and communicate insights. Work closely with product managers."
+AI Integration Engineer,AppGenie,"San Jose, CA","openai, prompt engineering, python, flask","Integrate third-party AI APIs into existing applications, build robust abstractions, and monitor usage."
+SRE - Data Platform (Jr),CloudBridge,"Redwood City, CA","linux, bash, terraform, aws, python","Support data platform reliability, write automation scripts, and participate in on-call rotation."
+QA Automation Engineer (Python),QualityX,"Milpitas, CA","pytest, selenium, python","Create automated test suites, build test harnesses, and improve release quality."
+Graduate Software Engineer,NextPhase Labs,"Berkeley, CA","java, python, sql","Contribute to backend services, write SQL, and collaborate on design reviews."
+Intern - Data Engineering,DataNest,"San Jose, CA","python, sql, airflow, pipelines",Assist in building data pipelines and maintaining data quality checks.

@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Find Your Next Role</h1>
+<form method="get" action="{{ url_for('main.recommend_view') }}" class="form-grid">
+  <label>Skills / Keywords
+    <input type="text" name="skills" placeholder="python, flask, data pipelines, mlops">
+  </label>
+  <label>Desired Title
+    <input type="text" name="desired_title" placeholder="backend engineer, data engineer">
+  </label>
+  <label>Location
+    <input type="text" name="location" placeholder="San Jose, CA">
+  </label>
+  <button type="submit">Get Recommendations</button>
+</form>
+
+<section class="hint">
+  <h3>Try examples</h3>
+  <ul>
+    <li>Skills: <code>python, flask, mysql, fastapi</code> — Title: <code>backend</code> — Location: <code>San Jose</code></li>
+    <li>Skills: <code>pandas, airflow, sql</code> — Title: <code>data engineer</code> — Location: <code>Sunnyvale</code></li>
+    <li>Skills: <code>scikit-learn, numpy, nlp</code> — Title: <code>ml engineer</code> — Location: <code>Mountain View</code></li>
+  </ul>
+</section>
+{% endblock %}

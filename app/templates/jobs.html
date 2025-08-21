@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Jobs</h1>
+<form method="get" action="{{ url_for('main.jobs') }}" class="form-grid">
+  <input type="text" name="q" placeholder="Search title/description/tags" value="{{ q }}">
+  <input type="text" name="location" placeholder="Location" value="{{ location }}">
+  <button type="submit">Search</button>
+</form>
+
+<ul class="cards">
+  {% for j in jobs %}
+  <li class="card">
+    <h3>{{ j.title }}</h3>
+    <p class="meta">{{ j.company }} — {{ j.location }} — {{ j.posted_at.strftime('%Y-%m-%d') }}</p>
+    {% if j.tags %}<p><strong>Tags:</strong> {{ j.tags }}</p>{% endif %}
+    <p>{{ j.description[:300] }}{% if j.description|length > 300 %}...{% endif %}</p>
+  </li>
+  {% else %}
+  <p>No jobs found.</p>
+  {% endfor %}
+</ul>
+{% endblock %}
